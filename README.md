@@ -33,6 +33,6 @@ dotnet test week-02/Lab.Checks
 
 ## Where everything else lives
 
-**The course itself — labs, homework, lecture notes, slides — is in [dotnet-db-dev](https://github.com/jgrissom/dotnet-db-dev)**, and you read it in your browser. Slides are also published at **https://jgrissom.github.io/dotnet-db-dev/**.
+**The course itself — labs, homework, lecture notes, slides — is in [dotnet-db-dev](https://github.com/bschultz43/dotnet-db-dev)**, and you read it in your browser. Slides are also published at **https://bschultz43.github.io/dotnet-db-dev/**.
 
 You submit through Canvas: the URL of your own **private** `dotnet-db-coursework` repo.
